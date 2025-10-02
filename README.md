@@ -7,3 +7,15 @@ Single-question multiple choice
 Real-time feedback with color-coded messages
 
 Clean, responsive layout
+
+Simple Calculator
+A lightweight web-based calculator built with HTML, CSS, and JavaScript. Performs basic arithmetic operations—addition, subtraction, multiplication, and division—on two user inputs.
+
+Features
+Clean layout with responsive input fields
+
+Four operation buttons: +, -, *, /
+
+Real-time result display
+
+Input validation with graceful handling of empty or invalid values
